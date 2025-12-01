@@ -1,0 +1,8 @@
+Video URL:
+https://namesroo2.github.io/player/?list=https://raw.githubusercontent.com/namesroo2/9e46dbe4cd63412f/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://namesroo2.github.io/player/?list=https://raw.githubusercontent.com/namesroo2/9e46dbe4cd63412f/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/KcZ9QwvH/Toonworld4all-Regular-Show-S01-E08-The-Unicorns-Have-Got-to-Go-1080p-HEVC-10bit-NF-WEB-DL-DUAL-ESub.jpg
